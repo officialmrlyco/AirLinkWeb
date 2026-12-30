@@ -1,3 +1,8 @@
+## AirLink retry and dashboard update (2026-08-14)
+
+- Fixing an EXCLUDED Till receipt must create durable `transaction_parts` before returning it to Pending. Retry uses the latest saved execution destinations only while no leg has completed; completed legs are never rerouted or resent. Current execution USSD/SIM settings are read when a leg is claimed.
+- Keep float full width with scale-down text on the dashboard. The compact metrics below are available runs and gross money received from local midnight, refreshed by receipt snapshots and one next-midnight timer.
+
 # AirLinkWeb
 
 ## LYCO TECHNOLOGIES product ownership (2026-09-12)
